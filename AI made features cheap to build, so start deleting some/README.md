@@ -5,7 +5,7 @@
 ## Drafts
 
 - [linkedin-post.md](./linkedin-post.md)
-- [devto-article.md](./devto-article.md)
+- [devto-post.md](./devto-post.md)
 - [first-comment.md](./first-comment.md)
 
 ## Sources

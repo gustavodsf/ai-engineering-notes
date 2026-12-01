@@ -11,12 +11,12 @@ I choose the topic. The draft is compiled in this repository on a branch and ope
 One folder per post, named after the post title:
 
 - `linkedin-post.md` — the LinkedIn text
-- `devto-article.md` — the full article for dev.to (newer posts only)
+- `devto-post.md` — the full article for dev.to (newer posts only)
 - `first-comment.md` — the first comment on the LinkedIn post, with the dev.to link (newer posts only)
 - `image.png` — the English infographic
 - `source/` — notes, transcripts and other references used for the post
 
-Older posts were published as LinkedIn-only pieces, so they have no `devto-article.md`.
+Older posts were published as LinkedIn-only pieces, so they have no `devto-post.md`.
 
 Published LinkedIn posts include a "More detail in:" link to this repository and to the post folder (`…/tree/main/<folder>`). Those are folder links, not file links, so they still work after this layout change. Source notes now live under `source/` inside each folder.
 
