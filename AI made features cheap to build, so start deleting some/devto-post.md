@@ -5,9 +5,9 @@ description: "Agents let us ship features in an afternoon. Keeping them costs th
 tags: ai, softwareengineering, productivity, architecture
 ---
 
-[NOTA PARA VOCÊ, Gustavo. Este bloco não vai no artigo publicado. Escreva aqui 2 ou 3 frases suas sobre uma feature real que quase ninguém usava: o que ela fazia, quanto tempo ficou no produto e o que você percebeu quando olhou quem usava.]
+In the projects I work on today, we don't measure which features people actually use. It is a feeling more than a number, but I keep noticing the same thing: the more code we ship, the less we stop to look at what we could remove.
 
-That is why I keep thinking about the months after a feature ships. Agents made the build fast. They did not make it cheaper to keep a feature that almost nobody uses.
+Now that writing code is cheap, I think that pause matters. We should look at what still needs maintenance and what we can delete, even if the only gain is a smaller context to work with.
 
 Say a team adds an export button in an afternoon, because an agent wrote it. A year later the button is still on the screen. Almost nobody clicks it. It still has tests, it still has to be checked when that screen changes, and the next person still has to understand it before touching the code.
 
