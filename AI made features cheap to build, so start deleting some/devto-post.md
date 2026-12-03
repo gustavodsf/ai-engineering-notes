@@ -5,9 +5,7 @@ description: "Agents let us ship features in an afternoon. Keeping them costs th
 tags: ai, softwareengineering, productivity, architecture
 ---
 
-In the projects I work on today, we don't measure which features people actually use. It is a feeling more than a number, but I keep noticing the same thing: the more code we ship, the less we stop to look at what we could remove.
-
-Now that writing code is cheap, I think that pause matters. We should look at what still needs maintenance and what we can delete, even if the only gain is a smaller context to work with.
+As AI use keeps growing, writing code is becoming a commodity. Looking at that in general, I think it is time to look back and ask how we can measure better, so we can decide what code to remove.
 
 Say a team adds an export button in an afternoon, because an agent wrote it. A year later the button is still on the screen. Almost nobody clicks it. It still has tests, it still has to be checked when that screen changes, and the next person still has to understand it before touching the code.
 
