@@ -1,4 +1,4 @@
-[GUSTAVO'S STORY: 2-3 sentences about a real underused feature: what it was, how long it stayed, what you noticed when you looked at who used it.]
+[NOTA PARA VOCÊ, Gustavo. Este bloco não vai no post publicado. Escreva aqui 2 ou 3 frases suas sobre uma feature real que quase ninguém usava: o que ela fazia, quanto tempo ficou no produto e o que você percebeu quando olhou quem usava.]
 
 That made me think about something we rarely talk about when we talk about AI coding. Agents make it cheap to add a feature, but every feature we keep still has to be tested, upgraded and debugged, whether anyone uses it or not. GitClear's 2026 report looked at 623 million code changes and found that the share touching code older than a year fell by 74% since 2023, while duplicated blocks went up 81%. It doesn't prove we are keeping dead features, but it fits a pattern where adding speeds up and cleaning up falls behind.
 
