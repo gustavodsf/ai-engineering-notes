@@ -42,7 +42,7 @@ A tech lead reviewing a long pull request file by file, writing two notes per fi
 - Bedrock's prompt caching page does not use the words "KV cache"; only Anthropic's does. The drafts attribute the KV cache link to Anthropic only.
 - Discrepancy between docs: Anthropic lists a 2,048-token minimum for Claude Opus 4.7; the Bedrock table lists 4,096 for Claude Opus 4.7. The drafts avoid per-model minimums for Opus 4.7 and only give the 512 to 4,096 range.
 - The vLLM numbers are from June 2023; the article says so.
-- Gustavo has not sent his personal story. Both drafts have a `[GUSTAVO'S STORY: ...]` placeholder.
+- Gustavo's personal story (sent 7 December 2026): it came from an edtech project for McGraw Hill, where the team ingested PDFs and students searched for topics. Both drafts open with it, written only from those facts.
 - The sentence about newer mid-conversation system/tool features does not claim anything about Gustavo's experience; he can confirm or cut it.
 - Opinion to confirm: prompt order treated "like part of the API contract of an agent"; logging cache read/creation tokens per step.
 - No image in this PR. The infographic will be generated in ChatGPT separately.

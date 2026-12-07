@@ -1,4 +1,4 @@
-[GUSTAVO'S STORY: 1 or 2 sentences from your work with prompt caching or agents. E.g. an agent resending the same long system prompt and tools on every step, or cache_read_input_tokens at zero on Bedrock.]
+I worked on an edtech project for McGraw Hill where we ingested PDFs and students searched for topics. That's where I started paying attention to the KV cache.
 
 When a model writes an answer, it keeps the keys and values it computed for the tokens it already read. That store is the KV cache. The next token uses it instead of recomputing the whole prefix, so the first word of a long prompt takes longer than the ones after it. The cache also takes GPU memory, and it grows with the context.
 

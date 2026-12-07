@@ -5,7 +5,7 @@ description: "A plain explanation of the KV cache inside a language model, how i
 tags: ai, llm, promptcaching, machinelearning
 ---
 
-[GUSTAVO'S STORY: 2 or 3 sentences from your own work to open the post. For example, a time you noticed `cache_read_input_tokens` at zero in an agent's API responses, or checked prompt caching costs on Bedrock, or saw a long system prompt and tool list being sent again on every agent step. Something real that made you look at how the cache works.]
+I worked on an edtech project for McGraw Hill, where we ingested PDFs and students searched for topics. That's where I started paying attention to the KV cache and to how much of a prompt gets processed again from one request to the next.
 
 ## What the model keeps from the tokens it already read
 
