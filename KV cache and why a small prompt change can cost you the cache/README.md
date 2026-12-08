@@ -1,6 +1,6 @@
 # KV cache and why a small prompt change can cost you the cache
 
-Draft for this week's post (Tue 08/12/2026 if merged in time, otherwise Thu 10/12/2026). Full article for dev.to and a short personal summary for LinkedIn. The image is pending: it will be generated in ChatGPT.
+Draft for this week's post (Tue 08/12/2026 if merged in time, otherwise Thu 10/12/2026). Full article for dev.to and a short personal summary for LinkedIn. The image (`image.png`) was generated in ChatGPT.
 
 ## Drafts
 

@@ -1,8 +1,10 @@
 I worked on an edtech project for McGraw Hill where we ingested PDFs and students searched for topics. That's where I started paying attention to the KV cache.
 
-When a model writes an answer, it keeps the keys and values it computed for the tokens it already read. That store is the KV cache. The next token uses it instead of recomputing the whole prefix, so the first word of a long prompt takes longer than the ones after it. The cache also takes GPU memory, and it grows with the context.
+The KV cache is a memory a language model keeps while writing an answer, one token at a time. For each token it already read, it stores a key and a value in every layer. For the next token, it looks those up instead of starting from the beginning again.
 
-Prompt caching in the Anthropic API keeps that KV cache between requests, so the next request can skip the prefix it already processed. It only works if the prefix starts exactly the same way. Bedrock's prompt caching follows the same prefix rule. A timestamp at the top of the system prompt, or a tool list that changes between steps, breaks the match. Then you pay for a new cache write. On most models, a cache read costs a tenth of normal input.
+The model fills this cache while reading the prompt, so with a long prompt the first word of the answer takes longer to appear than the ones after it. The cache also takes GPU memory, and it grows as the conversation gets longer.
+
+Many model APIs also let you reuse it between requests, a feature called prompt caching. It only works if the prompt starts exactly the same way as before. A timestamp at the top of the system prompt, or a tool list that changes between steps, is enough to lose it, and then the beginning of the prompt is processed again.
 
 I think the order of an agent's prompt should be treated like part of its API contract. Fixed tools and instructions first, whatever changes per request at the end.
 
