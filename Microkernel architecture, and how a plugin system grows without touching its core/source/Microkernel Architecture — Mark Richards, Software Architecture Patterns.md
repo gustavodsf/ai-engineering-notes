@@ -1,0 +1,21 @@
+# Microkernel Architecture — Mark Richards, Software Architecture Patterns (O'Reilly)
+
+Source: Software Architecture Patterns, 2nd edition, Mark Richards, O'Reilly Media, 2022, chapter 4 "Microkernel Architecture". Book page: https://www.oreilly.com/library/view/software-architecture-patterns/9781098134280/
+Text read: the free O'Reilly report PDF (https://storage.pardot.com/1009792/1685141235Z8bRQIn3/Software_Architecture_Patterns.pdf), chapter 4, on 14 December 2026. The online chapter page on oreilly.com is behind a login and was not readable.
+Related: the video cites Fundamentals of Software Architecture (Mark Richards and Neal Ford). That book was not read for this draft. Richards wrote this chapter alone.
+
+## Key points
+
+- The microkernel style is "flexible and extensible", letting a developer or end user add functionality as extensions or plug-ins without impacting the core. It is also called plug-in architecture. It fits product-based applications (packaged and downloadable in versions) and is common for custom internal business applications. Many operating systems use it, which gives the style its name.
+- Topology: two kinds of components, a core system and plug-in modules. The core can be minimal (older IDEs such as Eclipse) or more full featured (web browsers such as Chrome).
+- Plug-in modules are standalone, independent components with specialized processing, extra features, adapter logic or custom code. They should be independent of each other, and communication between plug-ins should be kept to a minimum to avoid confusing dependency issues.
+- Plug-in registry: the core must know which plug-ins are available and how to reach them. The registry holds each plug-in's name, contract details and remote access protocol details. Example in the text: a tax software plug-in called AuditChecker with its contract (input and output data) and contract format (XML). When contracts and access protocol are standard, the registry may hold only the name and an interface name.
+- Connections: separate libraries or modules (JAR, DLL) connected point to point, for example a method call through an interface. This gives a monolithic deployment model. Some frameworks support adding or changing plug-ins at runtime without restarting. Plug-ins can also live in a single codebase, shown by a namespace or package structure (the text's example is app.plugin.assessment.iphone12). Or they can be remote services accessed through REST or messaging, which makes the style a distributed architecture. All requests still go through the core.
+- Examples: the Eclipse IDE ("little more than a fancy editor" until you add plug-ins), internet browsers, and tools such as PMD, Jira and Jenkins. Business example: insurance claims processing, where the core holds the basic claim logic and each jurisdiction's rules are plug-ins, so rules can be added, removed and changed with little or no effect on the core or other plug-ins.
+- Considerations: it can describe the whole system or be embedded in another style (for example inside a single microservice). It supports evolutionary design and incremental development. It can be technically partitioned (adapters and configurations as plug-ins) or domain partitioned (plug-ins with extra functionality).
+- When to consider: as a starting point for a product-based or custom application with planned extensions, products that release features over time or control which users get which features, and applications with multiple configurations per client environment or deployment model. It is relatively simple and cost-effective for tight budgets and deadlines.
+- When not to consider: all requests go through the core, so the core is the main bottleneck, the style is not well suited to highly scalable and elastic systems, and fault tolerance is not good. If most changes land in the core and plug-ins are not holding the extra functionality, it is likely a poor match.
+
+## Takeaway
+
+The chapter agrees with the video on the core and plug-in split, the registry, plug-in independence, the three ways to connect plug-ins, the product-based fit and the plugin-per-variation use. Richards adds the scalability and fault-tolerance limits. The "contract" and the versioning advice come from the video, since the chapter describes contracts only as part of the registry entry.
