@@ -5,7 +5,7 @@ description: "Six habits from a Claude Code video with 50 tips that match how I 
 tags: ai, claudecode, productivity, softwareengineering
 ---
 
-I watched a video with 50 Claude Code tips by John Kim, who describes himself as a Staff Software Engineer. He says he has used Claude Code for about six months, around 12 hours a day. I already did about half of what he covers. The other half made me look again at a few of my habits.
+I watched [a video with 50 Claude Code tips by John Kim](https://www.youtube.com/watch?v=mZzhfPle9QU). He says he has used Claude Code for about six months, around 12 hours a day. I already did about half of what he covers. The other half made me look again at a few of my habits.
 
 Claude Code is a coding agent that runs in your terminal. It reads your repository, edits files and runs commands. Most of what follows works with any coding agent, and the commands are the ones Claude Code uses. Here are the six points that matched my daily routine best, and one rule about autonomy that I learned the hard way.
 

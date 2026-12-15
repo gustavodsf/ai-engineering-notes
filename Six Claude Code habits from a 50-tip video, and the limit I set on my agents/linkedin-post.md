@@ -1,4 +1,4 @@
-Assisti um vídeo de um Staff Engineer com 50 dicas de Claude Code. Metade eu já fazia. A outra metade me fez repensar umas coisas.
+Assisti um vídeo de um Staff Engineer com 50 dicas de Claude Code. Metade eu já fazia.
 
 O que mais bateu com a minha rotina:
 
