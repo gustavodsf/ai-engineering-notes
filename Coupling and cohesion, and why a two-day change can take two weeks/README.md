@@ -1,6 +1,6 @@
 # Coupling and cohesion, and why a two-day change can take two weeks
 
-Draft for Thursday 17/12/2026 (if merged in time). Full article for dev.to, and a short personal LinkedIn post in Portuguese. The LinkedIn base text was written by another assistant, not by Gustavo, so it is **not** verbatim. The edits are listed in the PR description. The video link goes in the first comment (see the end of `linkedin-post.md`).
+Draft for Thursday 17/12/2026 (if merged in time). Full article for dev.to, and a short personal LinkedIn post in English (Gustavo asked on 17/12 to switch the LinkedIn post to English). The LinkedIn base text was written by another assistant, not by Gustavo, so it is **not** verbatim. The edits are listed in the PR description. The video link goes in the first comment (see the end of `linkedin-post.md`).
 
 ## Drafts
 
@@ -12,7 +12,7 @@ The dev.to link goes in the first comment, at the `[DEV.TO LINK]` placeholder, o
 
 ## Open items for Gustavo
 
-- The LinkedIn paragraph starting with "Já vivi isso em PR." is a personal experience claim that was not confirmed. Confirm it is yours or remove it. The dev.to article has the same paragraph, marked with an HTML comment TODO.
+- The personal paragraph now tells the story Gustavo described in his review comment on 17/12 (a legacy system built for "parainha do brasil", read as "para a Marinha do Brasil"). Confirm "Marinha do Brasil" is right before merging.
 
 ## Sources
 

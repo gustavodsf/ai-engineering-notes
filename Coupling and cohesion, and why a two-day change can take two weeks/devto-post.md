@@ -39,8 +39,7 @@ One dependency often shows up in more than one kind, and two parts can be tight 
 
 Now run the bookstore rule through these lenses. Orders has to calculate the fee. Payments has to receive it, which is structural. The sales report has to sum something other than the item prices, which is data. The email has to print the amount paid, which is behavioral. Everything ships in one deploy. That is four places and one full release for a single rule, and only the first one is really about shipping. John Ousterhout calls this change amplification, as Elemar mentions in the video: a change that looks small in intent touches many places.
 
-<!-- TODO (Gustavo): confirm this paragraph is your own experience, or remove it. It comes from the LinkedIn base text, which another assistant wrote. -->
-I have lived this in a pull request. The rule looked simple, and the review found config in cache, a default value hiding a missing key, and a decision being recalculated in a later step. None of it showed up in the diagram.
+I've been through this on a legacy system I developed for the Brazilian Navy. We were focused on shipping the feature instead of improving how the project was organized, which would have let us move forward with more quality. It's a point we have to watch today, because AI can amplify the problems we already have.
 
 ## Design patterns swap one coupling for another
 

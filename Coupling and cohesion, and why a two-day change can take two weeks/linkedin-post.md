@@ -1,32 +1,32 @@
-"É coisa de dois dias." Virou duas semanas.
+"It's a two-day thing." It turned into two weeks.
 
-Quem nunca? Assisti um vídeo do Elemar Jr sobre acoplamento e coesão que explica exatamente por quê. O exemplo é um cupom de desconto numa plataforma de cursos. A regra é simples, mas mexeu em cinco lugares, e só dois tinham a ver com o cupom.
+Who hasn't been there? I watched a video by Elemar Jr about coupling and cohesion that explains exactly why. The example is a discount coupon on a course platform. The rule is simple, but it touched five places, and only two of them had to do with the coupon.
 
-O que mudou minha forma de olhar é que acoplamento não é um só. O Elemar propõe cinco tipos.
+What changed how I look at it is that coupling comes in more than one kind. Elemar proposes five.
 
-1. Estrutural: um código chama o outro. O compilador te avisa.
-2. Dados: dois lugares leem a mesma tabela. Ninguém te avisa.
-3. Comportamental: você depende de uma suposição, tipo "preço do curso = valor pago". Costuma ser descoberto em produção.
-4. Temporal: um serviço precisa do outro no ar, ao mesmo tempo.
-5. Implantação: mudou um texto, sobe tudo junto.
+1. Structural: one piece of code calls another. The compiler warns you.
+2. Data: two places read the same table. Nobody warns you.
+3. Behavioral: you depend on an assumption, like "course price = amount paid". It's usually discovered in production.
+4. Temporal: one service needs the other up, at the same time.
+5. Deployment: you change a line of text, and everything ships together.
 
-Colocar uma fila no meio derruba o temporal, mas o de dados continua do mesmo tamanho. Então a pergunta que ajuda é "está acoplado em quê?".
+Putting a queue in the middle takes the temporal coupling down, but the data coupling stays the same size. So the question that helps is "coupled in what?".
 
-Já vivi isso em PR. A regra parecia simples, o review achou config em cache, valor padrão escondendo chave faltando, decisão sendo recalculada num passo depois. Nada disso aparecia no diagrama.
+I've been through this on a legacy system I developed for the Brazilian Navy. We were focused on shipping the feature instead of improving how the project was organized, which would have let us move forward with more quality. It's a point we have to watch today, because AI can amplify the problems we already have.
 
-A dica prática que mais gostei é que o histórico do git mostra o acoplamento real, aquele que o diagrama não mostra. Arquivos que mudam juntos com frequência estão acoplados, com ou sem seta no diagrama.
+The practical tip I liked most is that the git history shows the real coupling, the one the diagram doesn't show. Files that often change together are coupled, with or without an arrow on the diagram.
 git log --since="6 months ago" --name-only --format="@%h" | awk '/^@/{n=0;next} NF{f[n++]=$0; for(i=0;i<n-1;i++) p[f[i]" | "f[n-1]]++} END{for(k in p) print p[k], k}' | sort -rn | head -20
 
-E o contraponto é que desacoplar cedo demais também custa. Só vale pagar quando o acoplamento é forte, as partes estão longe e mudam muito.
+And the counterpoint is that decoupling too early also costs. It's only worth paying for when the coupling is strong, the parts are far apart and they change a lot.
 
-Link do vídeo nos comentários.
+Video link in the comments.
 
-#ArquiteturaDeSoftware #EngenhariaDeSoftware
+#SoftwareArchitecture #SoftwareEngineering
 
 ---
 
 ## Primeiro comentário
 
-Vídeo: https://www.youtube.com/watch?v=H5uaRt1n8ew
+Video: https://www.youtube.com/watch?v=H5uaRt1n8ew
 
-Artigo no dev.to: [DEV.TO LINK] (preencher na hora de publicar, depois que o artigo estiver no ar)
+Article on dev.to: [DEV.TO LINK] (fill in when publishing, after the article is live)
