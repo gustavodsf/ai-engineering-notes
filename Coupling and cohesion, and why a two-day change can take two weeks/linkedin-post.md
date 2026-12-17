@@ -29,4 +29,4 @@ Video link in the comments.
 
 Video: https://www.youtube.com/watch?v=H5uaRt1n8ew
 
-Article on dev.to: [DEV.TO LINK] (fill in when publishing, after the article is live)
+Article on dev.to: https://dev.to/gustavodsf/coupling-and-cohesion-and-why-a-two-day-change-can-take-two-weeks-14h0
